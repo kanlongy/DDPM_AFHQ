@@ -1,0 +1,85 @@
+_wandb:
+    value:
+        cli_version: 0.21.3
+        e:
+            4ghnadxlejumc57nlywme1koa7cpl63j:
+                args:
+                    - --train_steps=1000
+                    - --save_and_sample_every=100
+                    - --fid
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 16
+                cpu_count_logical: 24
+                cudaVersion: "12.2"
+                disk:
+                    /:
+                        total: "143062839296"
+                        used: "60763758592"
+                email: kanlongy@andrew.cmu.edu
+                executable: /home/ye/anaconda3/envs/genai/bin/python
+                git:
+                    commit: b8c0b95d4c3210debbc98076dabe7b4bb7698936
+                    remote: https://github.com/kanlongy/DDPM_AFHQ.git
+                gpu: NVIDIA GeForce RTX 4060 Laptop GPU
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ada
+                      cudaCores: 3072
+                      memoryTotal: "8585740288"
+                      name: NVIDIA GeForce RTX 4060 Laptop GPU
+                      uuid: GPU-a047ad21-111d-144d-24a0-fa16c9929b6a
+                host: ye-ThinkBook-16p-G5-IRX
+                memory:
+                    total: "33426276352"
+                os: Linux-5.15.0-139-generic-x86_64-with-glibc2.31
+                program: /home/ye/Packages/DDPM_AFHQ/main.py
+                python: CPython 3.10.18
+                root: /home/ye/Packages/DDPM_AFHQ
+                startedAt: "2025-10-03T14:09:38.736866Z"
+                writerId: 4ghnadxlejumc57nlywme1koa7cpl63j
+        m: []
+        python_version: 3.10.18
+        t:
+            "1":
+                - 1
+                - 41
+            "2":
+                - 1
+                - 41
+            "3":
+                - 2
+                - 13
+                - 16
+            "4": 3.10.18
+            "5": 0.21.3
+            "10":
+                - 20
+            "12": 0.21.3
+            "13": linux-x86_64
+batch_size:
+    value: 32
+data_class:
+    value: cat
+dataloader_workers:
+    value: 16
+fid:
+    value: true
+image_size:
+    value: 32
+learning_rate:
+    value: 0.001
+save_and_sample_every:
+    value: 100
+time_steps:
+    value: 50
+train_steps:
+    value: 1000
+unet_dim:
+    value: 16
+unet_dim_mults:
+    value:
+        - 1
+        - 2
+        - 4
+        - 8

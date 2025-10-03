@@ -1,0 +1,53 @@
+dataset length: 5153, dataset class: cat
+FID sample_ddpm_0 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.52it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_0
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 12.74it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_1 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.65it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_1
+FID  : 100%|████████████████████████████████████| 47/47 [00:04<00:00, 10.37it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_2 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.40it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_2
+FID  : 100%|████████████████████████████████████| 47/47 [00:04<00:00, 10.25it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_3 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.39it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_3
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 12.28it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_4 : 100%|███████████████████████| 16/16 [00:03<00:00,  5.28it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_4
+FID  : 100%|████████████████████████████████████| 47/47 [00:05<00:00,  8.43it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_5 : 100%|███████████████████████| 16/16 [00:03<00:00,  5.28it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_5
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 12.45it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_6 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.40it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_6
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 12.43it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_7 : 100%|███████████████████████| 16/16 [00:03<00:00,  5.31it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_7
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 12.51it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_8 : 100%|███████████████████████| 16/16 [00:02<00:00,  5.51it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_8
+FID  : 100%|████████████████████████████████████| 47/47 [00:04<00:00, 10.20it/s]
+Found 1500 images in the folder ./data/val/
+FID sample_ddpm_9 : 100%|███████████████████████| 16/16 [00:03<00:00,  5.32it/s]
+compute FID between two folders
+Found 512 images in the folder results/sample_ddpm_9
+FID  : 100%|████████████████████████████████████| 47/47 [00:03<00:00, 11.87it/s]
+Found 1500 images in the folder ./data/val/
+steps: 100%|████████████████████████████████| 1000/1000 [04:36<00:00,  3.62it/s]
+training completed

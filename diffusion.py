@@ -142,7 +142,7 @@ class Diffusion(nn.Module):
 
         coef1 = extract(self.posterior_mean_coef1, t, x.shape)
         coef2 = extract(self.posterior_mean_coef2, t, x.shape)
-        posterior_mean = coef1 * x + coef2 * pred_x_0
+        posterior_mean = coef1 * pred_x_0 + coef2 * x
     
         if t_index == 0:
             return posterior_mean
