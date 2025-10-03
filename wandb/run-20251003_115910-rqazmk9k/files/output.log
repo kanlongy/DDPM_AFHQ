@@ -1,0 +1,3 @@
+dataset length: 5153, dataset class: cat
+steps: 100%|██████████████████████████████| 10000/10000 [12:43<00:00, 13.09it/s]
+training completed
